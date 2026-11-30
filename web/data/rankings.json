@@ -1,6 +1,6 @@
 {
   "source": "https://www.ufc.com/rankings",
-  "fetched_at": "2026-11-28T01:42:59+00:00",
+  "fetched_at": "2026-11-30T00:57:53+00:00",
   "last_updated": "Tuesday, Nov. 24",
   "divisions": [
     {
@@ -130,17 +130,17 @@
       "ranked": [
         {
           "rank": 1,
-          "name": "Alexandre Pantoja",
-          "slug": "alexandre-pantoja",
-          "change": null,
-          "id": "alexandre-pantoja"
-        },
-        {
-          "rank": 1,
           "name": "Manel Kape",
           "slug": "manel-kape",
           "change": "+1",
           "id": "manel-kape"
+        },
+        {
+          "rank": 1,
+          "name": "Alexandre Pantoja",
+          "slug": "alexandre-pantoja",
+          "change": null,
+          "id": "alexandre-pantoja"
         },
         {
           "rank": 3,
@@ -323,17 +323,17 @@
         },
         {
           "rank": 12,
-          "name": "Deiveson Figueiredo",
-          "slug": "deiveson-figueiredo",
-          "change": null,
-          "id": "deiveson-figueiredo"
-        },
-        {
-          "rank": 12,
           "name": "Marcus McGhee",
           "slug": "marcus-mcghee",
           "change": "+1",
           "id": "marcus-mcghee"
+        },
+        {
+          "rank": 12,
+          "name": "Deiveson Figueiredo",
+          "slug": "deiveson-figueiredo",
+          "change": null,
+          "id": "deiveson-figueiredo"
         },
         {
           "rank": 14,
@@ -1413,17 +1413,17 @@
         },
         {
           "rank": 2,
-          "name": "Julianna Peña",
-          "slug": "julianna-pena",
-          "change": null,
-          "id": "julianna-pena"
-        },
-        {
-          "rank": 2,
           "name": "Joselyne Edwards",
           "slug": "joselyne-edwards",
           "change": null,
           "id": "joselyne-edwards"
+        },
+        {
+          "rank": 2,
+          "name": "Julianna Peña",
+          "slug": "julianna-pena",
+          "change": null,
+          "id": "julianna-pena"
         },
         {
           "rank": 4,
