@@ -1,6 +1,6 @@
 {
   "source": "https://www.ufc.com/rankings",
-  "fetched_at": "2026-11-30T00:57:53+00:00",
+  "fetched_at": "2026-12-05T01:27:48+00:00",
   "last_updated": "Tuesday, Nov. 24",
   "divisions": [
     {
@@ -130,17 +130,17 @@
       "ranked": [
         {
           "rank": 1,
-          "name": "Manel Kape",
-          "slug": "manel-kape",
-          "change": "+1",
-          "id": "manel-kape"
-        },
-        {
-          "rank": 1,
           "name": "Alexandre Pantoja",
           "slug": "alexandre-pantoja",
           "change": null,
           "id": "alexandre-pantoja"
+        },
+        {
+          "rank": 1,
+          "name": "Manel Kape",
+          "slug": "manel-kape",
+          "change": "+1",
+          "id": "manel-kape"
         },
         {
           "rank": 3,
@@ -207,17 +207,17 @@
         },
         {
           "rank": 12,
-          "name": "Sumudaerji",
-          "slug": "su-mudaerji",
-          "change": null,
-          "id": "sumudaerji"
-        },
-        {
-          "rank": 12,
           "name": "Steve Erceg",
           "slug": "steve-erceg",
           "change": null,
           "id": "steve-erceg"
+        },
+        {
+          "rank": 12,
+          "name": "Sumudaerji",
+          "slug": "su-mudaerji",
+          "change": null,
+          "id": "sumudaerji"
         },
         {
           "rank": 14,
@@ -1413,17 +1413,17 @@
         },
         {
           "rank": 2,
-          "name": "Joselyne Edwards",
-          "slug": "joselyne-edwards",
-          "change": null,
-          "id": "joselyne-edwards"
-        },
-        {
-          "rank": 2,
           "name": "Julianna Peña",
           "slug": "julianna-pena",
           "change": null,
           "id": "julianna-pena"
+        },
+        {
+          "rank": 2,
+          "name": "Joselyne Edwards",
+          "slug": "joselyne-edwards",
+          "change": null,
+          "id": "joselyne-edwards"
         },
         {
           "rank": 4,
