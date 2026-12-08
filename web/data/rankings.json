@@ -1,6 +1,6 @@
 {
   "source": "https://www.ufc.com/rankings",
-  "fetched_at": "2026-12-07T00:46:51+00:00",
+  "fetched_at": "2026-12-08T06:19:00+00:00",
   "last_updated": "Tuesday, Nov. 24",
   "divisions": [
     {
@@ -130,17 +130,17 @@
       "ranked": [
         {
           "rank": 1,
-          "name": "Alexandre Pantoja",
-          "slug": "alexandre-pantoja",
-          "change": null,
-          "id": "alexandre-pantoja"
-        },
-        {
-          "rank": 1,
           "name": "Manel Kape",
           "slug": "manel-kape",
           "change": "+1",
           "id": "manel-kape"
+        },
+        {
+          "rank": 1,
+          "name": "Alexandre Pantoja",
+          "slug": "alexandre-pantoja",
+          "change": null,
+          "id": "alexandre-pantoja"
         },
         {
           "rank": 3,
@@ -323,17 +323,17 @@
         },
         {
           "rank": 12,
-          "name": "Deiveson Figueiredo",
-          "slug": "deiveson-figueiredo",
-          "change": null,
-          "id": "deiveson-figueiredo"
-        },
-        {
-          "rank": 12,
           "name": "Marcus McGhee",
           "slug": "marcus-mcghee",
           "change": "+1",
           "id": "marcus-mcghee"
+        },
+        {
+          "rank": 12,
+          "name": "Deiveson Figueiredo",
+          "slug": "deiveson-figueiredo",
+          "change": null,
+          "id": "deiveson-figueiredo"
         },
         {
           "rank": 14,
@@ -362,17 +362,17 @@
       "ranked": [
         {
           "rank": 1,
-          "name": "Diego Lopes",
-          "slug": "diego-lopes",
-          "change": "+1",
-          "id": "diego-lopes"
-        },
-        {
-          "rank": 1,
           "name": "Movsar Evloev",
           "slug": "movsar-evloev",
           "change": null,
           "id": "movsar-evloev"
+        },
+        {
+          "rank": 1,
+          "name": "Diego Lopes",
+          "slug": "diego-lopes",
+          "change": "+1",
+          "id": "diego-lopes"
         },
         {
           "rank": 3,
