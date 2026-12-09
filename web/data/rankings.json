@@ -1,7 +1,7 @@
 {
   "source": "https://www.ufc.com/rankings",
-  "fetched_at": "2026-12-08T06:19:00+00:00",
-  "last_updated": "Tuesday, Nov. 24",
+  "fetched_at": "2026-12-09T03:57:38+00:00",
+  "last_updated": "Tuesday, Dec. 08",
   "divisions": [
     {
       "division": "Men's Pound-for-Pound",
@@ -130,17 +130,17 @@
       "ranked": [
         {
           "rank": 1,
-          "name": "Manel Kape",
-          "slug": "manel-kape",
-          "change": "+1",
-          "id": "manel-kape"
-        },
-        {
-          "rank": 1,
           "name": "Alexandre Pantoja",
           "slug": "alexandre-pantoja",
           "change": null,
           "id": "alexandre-pantoja"
+        },
+        {
+          "rank": 1,
+          "name": "Manel Kape",
+          "slug": "manel-kape",
+          "change": null,
+          "id": "manel-kape"
         },
         {
           "rank": 3,
@@ -207,17 +207,17 @@
         },
         {
           "rank": 12,
-          "name": "Sumudaerji",
-          "slug": "su-mudaerji",
-          "change": null,
-          "id": "sumudaerji"
-        },
-        {
-          "rank": 12,
           "name": "Steve Erceg",
           "slug": "steve-erceg",
           "change": null,
           "id": "steve-erceg"
+        },
+        {
+          "rank": 12,
+          "name": "Sumudaerji",
+          "slug": "su-mudaerji",
+          "change": null,
+          "id": "sumudaerji"
         },
         {
           "rank": 14,
@@ -325,7 +325,7 @@
           "rank": 12,
           "name": "Marcus McGhee",
           "slug": "marcus-mcghee",
-          "change": "+1",
+          "change": null,
           "id": "marcus-mcghee"
         },
         {
@@ -371,7 +371,7 @@
           "rank": 1,
           "name": "Diego Lopes",
           "slug": "diego-lopes",
-          "change": "+1",
+          "change": null,
           "id": "diego-lopes"
         },
         {
@@ -385,42 +385,42 @@
           "rank": 4,
           "name": "Jean Silva",
           "slug": "jean-silva",
-          "change": "+1",
+          "change": null,
           "id": null
         },
         {
           "rank": 5,
           "name": "Kevin Vallejos",
           "slug": "kevin-vallejos",
-          "change": "+4",
+          "change": null,
           "id": "kevin-vallejos"
         },
         {
           "rank": 6,
           "name": "Aljamain Sterling",
           "slug": "aljamain-sterling",
-          "change": "-2",
+          "change": null,
           "id": "aljamain-sterling"
         },
         {
           "rank": 7,
           "name": "Arnold Allen",
           "slug": "arnold-allen",
-          "change": "-1",
+          "change": null,
           "id": "arnold-allen"
         },
         {
           "rank": 8,
           "name": "Yair Rodriguez",
           "slug": "yair-rodriguez",
-          "change": "-1",
+          "change": null,
           "id": "yair-rodriguez"
         },
         {
           "rank": 9,
           "name": "Youssef Zalal",
           "slug": "youssef-zalal",
-          "change": "-1",
+          "change": null,
           "id": "youssef-zalal"
         },
         {
@@ -448,7 +448,7 @@
           "rank": 13,
           "name": "Pat Sabatini",
           "slug": "pat-sabatini",
-          "change": "+2",
+          "change": null,
           "id": "pat-sabatini"
         },
         {
@@ -462,7 +462,7 @@
           "rank": 15,
           "name": "Josh Emmett",
           "slug": "josh-emmett",
-          "change": "NR",
+          "change": null,
           "id": "josh-emmett"
         }
       ]
@@ -666,14 +666,14 @@
           "rank": 11,
           "name": "Uroš Medić",
           "slug": "uros-medic",
-          "change": "+1",
+          "change": null,
           "id": "uros-medic"
         },
         {
           "rank": 12,
           "name": "Yaroslav Amosov",
           "slug": "yaroslav-amosov",
-          "change": "-1",
+          "change": null,
           "id": "yaroslav-amosov"
         },
         {
@@ -766,52 +766,52 @@
         },
         {
           "rank": 9,
-          "name": "Israel Adesanya",
-          "slug": "israel-adesanya",
-          "change": null,
-          "id": "israel-adesanya"
+          "name": "Christian Leroy Duncan",
+          "slug": "christian-leroy-duncan",
+          "change": "+1",
+          "id": "christian-leroy-duncan"
         },
         {
           "rank": 10,
-          "name": "Christian Leroy Duncan",
-          "slug": "christian-leroy-duncan",
-          "change": null,
-          "id": "christian-leroy-duncan"
+          "name": "Roman Kopylov",
+          "slug": "roman-kopylov",
+          "change": "NR",
+          "id": null
         },
         {
           "rank": 11,
           "name": "Ikram Aliskerov",
           "slug": "ikram-aliskerov",
-          "change": "+2",
+          "change": null,
           "id": "ikram-aliskerov"
         },
         {
           "rank": 12,
           "name": "Abus Magomedov",
           "slug": "abus-magomedov",
-          "change": "-1",
+          "change": null,
           "id": "abus-magomedov"
         },
         {
           "rank": 13,
-          "name": "Bo Nickal",
-          "slug": "bo-nickal",
-          "change": "+1",
-          "id": "bo-nickal"
+          "name": "Israel Adesanya",
+          "slug": "israel-adesanya",
+          "change": "-4",
+          "id": "israel-adesanya"
         },
         {
           "rank": 14,
-          "name": "Shara Magomedov",
-          "slug": "shara-magomedov",
-          "change": "+1",
-          "id": "shara-magomedov"
+          "name": "Bo Nickal",
+          "slug": "bo-nickal",
+          "change": "-1",
+          "id": "bo-nickal"
         },
         {
           "rank": 15,
-          "name": "Jared Cannonier",
-          "slug": "jared-cannonier",
-          "change": "-3",
-          "id": "jared-cannonier"
+          "name": "Shara Magomedov",
+          "slug": "shara-magomedov",
+          "change": "-1",
+          "id": "shara-magomedov"
         }
       ]
     },
@@ -835,42 +835,42 @@
           "rank": 2,
           "name": "Navajo Stirling",
           "slug": "navajo-stirling",
-          "change": "+3",
+          "change": null,
           "id": "navajo-stirling"
         },
         {
           "rank": 3,
           "name": "Jiří Procházka",
           "slug": "jiri-prochazka",
-          "change": "-1",
+          "change": null,
           "id": "jiri-prochazka"
         },
         {
           "rank": 4,
           "name": "Alex Pereira",
           "slug": "alex-pereira",
-          "change": "-1",
+          "change": null,
           "id": "alex-pereira"
         },
         {
           "rank": 5,
           "name": "Khalil Rountree Jr.",
           "slug": "khalil-rountree-jr",
-          "change": "-1",
+          "change": null,
           "id": "khalil-rountree-jr"
         },
         {
           "rank": 6,
           "name": "Dominick Reyes",
           "slug": "dominick-reyes",
-          "change": "+1",
+          "change": null,
           "id": "dominick-reyes"
         },
         {
           "rank": 7,
           "name": "Paulo Costa",
           "slug": "paulo-costa",
-          "change": "-1",
+          "change": null,
           "id": "paulo-costa"
         },
         {
@@ -1102,28 +1102,28 @@
           "rank": 7,
           "name": "Amanda Nunes",
           "slug": "amanda-nunes",
-          "change": "+3",
+          "change": null,
           "id": "amanda-nunes"
         },
         {
           "rank": 8,
           "name": "Manon Fiorot",
           "slug": "manon-fiorot",
-          "change": "-1",
+          "change": null,
           "id": "manon-fiorot"
         },
         {
           "rank": 9,
           "name": "Tatiana Suarez",
           "slug": "tatiana-suarez",
-          "change": "-1",
+          "change": null,
           "id": "tatiana-suarez"
         },
         {
           "rank": 10,
           "name": "Jasmine Jasudavicius",
           "slug": "jasmine-jasudavicius",
-          "change": "-1",
+          "change": null,
           "id": "jasmine-jasudavicius"
         },
         {
@@ -1144,21 +1144,21 @@
           "rank": 13,
           "name": "Rose Namajunas",
           "slug": "rose-namajunas",
-          "change": "+1",
+          "change": null,
           "id": "rose-namajunas"
         },
         {
           "rank": 14,
           "name": "Denise Gomes",
           "slug": "denise-gomes",
-          "change": "+1",
+          "change": null,
           "id": "denise-gomes"
         },
         {
           "rank": 15,
           "name": "Joselyne Edwards",
           "slug": "joselyne-edwards",
-          "change": "NR",
+          "change": null,
           "id": "joselyne-edwards"
         }
       ]
@@ -1190,91 +1190,91 @@
           "rank": 3,
           "name": "Denise Gomes",
           "slug": "denise-gomes",
-          "change": "+1",
+          "change": null,
           "id": "denise-gomes"
         },
         {
           "rank": 4,
           "name": "Gillian Robertson",
           "slug": "gillian-robertson",
-          "change": "+1",
+          "change": null,
           "id": "gillian-robertson"
         },
         {
           "rank": 5,
           "name": "Fatima Kline",
           "slug": "fatima-kline",
-          "change": "+1",
+          "change": null,
           "id": "fatima-kline"
         },
         {
           "rank": 6,
           "name": "Yan Xiaonan",
           "slug": "yan-xiaonan",
-          "change": "+1",
+          "change": null,
           "id": "yan-xiaonan"
         },
         {
           "rank": 7,
           "name": "Loopy Godinez",
           "slug": "loopy-godinez",
-          "change": "+1",
+          "change": null,
           "id": "loopy-godinez"
         },
         {
           "rank": 8,
           "name": "Alexia Thainara",
           "slug": "alexia-thainara",
-          "change": "+1",
+          "change": null,
           "id": "alexia-thainara"
         },
         {
           "rank": 9,
           "name": "Tabatha Ricci",
           "slug": "tabatha-ricci",
-          "change": "+1",
+          "change": null,
           "id": "tabatha-ricci"
         },
         {
           "rank": 10,
           "name": "Amanda Lemos",
           "slug": "amanda-lemos",
-          "change": "+1",
+          "change": null,
           "id": "amanda-lemos"
         },
         {
           "rank": 11,
           "name": "Jéssica Andrade",
           "slug": "jessica-andrade",
-          "change": "+1",
+          "change": null,
           "id": "jessica-andrade"
         },
         {
           "rank": 12,
           "name": "Amanda Ribas",
           "slug": "amanda-ribas",
-          "change": "+1",
+          "change": null,
           "id": "amanda-ribas"
         },
         {
           "rank": 13,
           "name": "Piera Rodriguez",
           "slug": "piera-rodriguez",
-          "change": "+1",
+          "change": null,
           "id": "piera-rodriguez"
         },
         {
           "rank": 14,
           "name": "Angela Hill",
           "slug": "angela-hill",
-          "change": "+1",
+          "change": null,
           "id": "angela-hill"
         },
         {
           "rank": 15,
           "name": "Mizuki",
           "slug": "mizuki-inoue",
-          "change": "NR",
+          "change": null,
           "id": "mizuki"
         }
       ]
@@ -1413,17 +1413,17 @@
         },
         {
           "rank": 2,
-          "name": "Joselyne Edwards",
-          "slug": "joselyne-edwards",
-          "change": null,
-          "id": "joselyne-edwards"
-        },
-        {
-          "rank": 2,
           "name": "Julianna Peña",
           "slug": "julianna-pena",
           "change": null,
           "id": "julianna-pena"
+        },
+        {
+          "rank": 2,
+          "name": "Joselyne Edwards",
+          "slug": "joselyne-edwards",
+          "change": null,
+          "id": "joselyne-edwards"
         },
         {
           "rank": 4,
@@ -1450,14 +1450,14 @@
           "rank": 7,
           "name": "Bia Mesquita",
           "slug": "bia-mesquita",
-          "change": "+1",
+          "change": null,
           "id": "bia-mesquita"
         },
         {
           "rank": 8,
           "name": "Raquel Pennington",
           "slug": "raquel-pennington",
-          "change": "-1",
+          "change": null,
           "id": "raquel-pennington"
         },
         {
@@ -1483,31 +1483,31 @@
         },
         {
           "rank": 12,
-          "name": "Macy Chiasson",
-          "slug": "macy-chiasson",
-          "change": null,
-          "id": "macy-chiasson"
-        },
-        {
-          "rank": 13,
           "name": "Nora Cornolle",
           "slug": "nora-cornolle",
-          "change": null,
+          "change": "+1",
           "id": "nora-cornolle"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Alice Pereira",
           "slug": "alice-pereira",
-          "change": null,
+          "change": "+1",
           "id": "alice-pereira"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Chelsea Chandler",
           "slug": "chelsea-chandler",
-          "change": null,
+          "change": "+1",
           "id": "chelsea-chandler"
+        },
+        {
+          "rank": 15,
+          "name": "Melissa Croden",
+          "slug": "melissa-croden",
+          "change": "NR",
+          "id": null
         }
       ]
     }
