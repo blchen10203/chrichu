@@ -5779,7 +5779,7 @@
       "sub_wins": 0,
       "win_pct": 67,
       "finish_rate": 0,
-      "age": 32
+      "age": 33
     }
   },
   {
@@ -6097,6 +6097,40 @@
       "knockdowns": 1,
       "sub_wins": 0,
       "age": 32
+    }
+  },
+  {
+    "id": "roman-kopylov",
+    "name": "Roman Kopylov",
+    "dob": "1991-05-04",
+    "active": true,
+    "daily": false,
+    "hasImage": true,
+    "metrics": {
+      "height": 72,
+      "reach": 75.0,
+      "slpm": 4.6,
+      "career_sig": 687,
+      "knockdowns": 10,
+      "td_avg": 1.1,
+      "sub_wins": 0,
+      "win_pct": 62,
+      "finish_rate": 75,
+      "age": 35
+    }
+  },
+  {
+    "id": "melissa-croden",
+    "name": "Melissa Croden",
+    "dob": "1991-04-12",
+    "active": true,
+    "daily": false,
+    "hasImage": true,
+    "metrics": {
+      "career_sig": 201,
+      "knockdowns": 1,
+      "sub_wins": 0,
+      "age": 35
     }
   }
 ]
