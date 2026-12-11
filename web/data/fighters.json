@@ -189,12 +189,12 @@
     "metrics": {
       "height": 76,
       "reach": 80.0,
-      "slpm": 4.0,
-      "career_sig": 1313,
+      "slpm": 4.1,
+      "career_sig": 1427,
       "knockdowns": 13,
       "td_avg": 0.0,
       "sub_wins": 0,
-      "win_pct": 68,
+      "win_pct": 65,
       "finish_rate": 38,
       "age": 37
     }
@@ -2792,12 +2792,12 @@
     "hasImage": true,
     "metrics": {
       "height": 73,
-      "slpm": 0.5,
-      "career_sig": 36,
+      "slpm": 0.4,
+      "career_sig": 37,
       "knockdowns": 0,
-      "td_avg": 0.8,
-      "sub_wins": 7,
-      "win_pct": 80,
+      "td_avg": 1.1,
+      "sub_wins": 10,
+      "win_pct": 85,
       "finish_rate": 100,
       "age": 59
     }
@@ -3726,11 +3726,11 @@
       "height": 73,
       "reach": 72.0,
       "slpm": 0.8,
-      "career_sig": 117,
+      "career_sig": 118,
       "knockdowns": 1,
-      "td_avg": 0.7,
-      "sub_wins": 4,
-      "win_pct": 46,
+      "td_avg": 0.8,
+      "sub_wins": 5,
+      "win_pct": 47,
       "finish_rate": 100,
       "age": 62
     }
@@ -3825,13 +3825,13 @@
     "metrics": {
       "height": 75,
       "reach": 74.0,
-      "slpm": 4.3,
-      "career_sig": 804,
+      "slpm": 4.1,
+      "career_sig": 854,
       "knockdowns": 4,
-      "td_avg": 0.8,
+      "td_avg": 0.7,
       "sub_wins": 0,
-      "win_pct": 83,
-      "finish_rate": 30,
+      "win_pct": 85,
+      "finish_rate": 36,
       "age": 29
     }
   },
@@ -4668,7 +4668,7 @@
       "sub_wins": 2,
       "win_pct": 64,
       "finish_rate": 56,
-      "age": 35
+      "age": 36
     }
   },
   {
@@ -4859,7 +4859,7 @@
     "daily": false,
     "hasImage": true,
     "metrics": {
-      "career_sig": 25,
+      "career_sig": 41,
       "knockdowns": 0,
       "sub_wins": 2,
       "age": 33
@@ -6109,13 +6109,13 @@
     "metrics": {
       "height": 72,
       "reach": 75.0,
-      "slpm": 4.6,
-      "career_sig": 687,
+      "slpm": 4.4,
+      "career_sig": 763,
       "knockdowns": 10,
-      "td_avg": 1.1,
+      "td_avg": 1.4,
       "sub_wins": 0,
-      "win_pct": 62,
-      "finish_rate": 75,
+      "win_pct": 64,
+      "finish_rate": 67,
       "age": 35
     }
   },
