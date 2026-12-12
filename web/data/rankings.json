@@ -1,6 +1,6 @@
 {
   "source": "https://www.ufc.com/rankings",
-  "fetched_at": "2026-12-11T09:31:16+00:00",
+  "fetched_at": "2026-12-12T09:59:13+00:00",
   "last_updated": "Tuesday, Dec. 08",
   "divisions": [
     {
@@ -323,17 +323,17 @@
         },
         {
           "rank": 12,
-          "name": "Marcus McGhee",
-          "slug": "marcus-mcghee",
-          "change": null,
-          "id": "marcus-mcghee"
-        },
-        {
-          "rank": 12,
           "name": "Deiveson Figueiredo",
           "slug": "deiveson-figueiredo",
           "change": null,
           "id": "deiveson-figueiredo"
+        },
+        {
+          "rank": 12,
+          "name": "Marcus McGhee",
+          "slug": "marcus-mcghee",
+          "change": null,
+          "id": "marcus-mcghee"
         },
         {
           "rank": 14,
@@ -362,17 +362,17 @@
       "ranked": [
         {
           "rank": 1,
-          "name": "Movsar Evloev",
-          "slug": "movsar-evloev",
-          "change": null,
-          "id": "movsar-evloev"
-        },
-        {
-          "rank": 1,
           "name": "Diego Lopes",
           "slug": "diego-lopes",
           "change": null,
           "id": "diego-lopes"
+        },
+        {
+          "rank": 1,
+          "name": "Movsar Evloev",
+          "slug": "movsar-evloev",
+          "change": null,
+          "id": "movsar-evloev"
         },
         {
           "rank": 3,
@@ -1413,17 +1413,17 @@
         },
         {
           "rank": 2,
-          "name": "Julianna Peña",
-          "slug": "julianna-pena",
-          "change": null,
-          "id": "julianna-pena"
-        },
-        {
-          "rank": 2,
           "name": "Joselyne Edwards",
           "slug": "joselyne-edwards",
           "change": null,
           "id": "joselyne-edwards"
+        },
+        {
+          "rank": 2,
+          "name": "Julianna Peña",
+          "slug": "julianna-pena",
+          "change": null,
+          "id": "julianna-pena"
         },
         {
           "rank": 4,
