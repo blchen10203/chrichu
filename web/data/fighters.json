@@ -409,13 +409,13 @@
     "metrics": {
       "height": 76,
       "reach": 79.0,
-      "slpm": 5.0,
-      "career_sig": 697,
-      "knockdowns": 7,
+      "slpm": 4.9,
+      "career_sig": 725,
+      "knockdowns": 8,
       "td_avg": 0.1,
       "sub_wins": 0,
-      "win_pct": 77,
-      "finish_rate": 80,
+      "win_pct": 79,
+      "finish_rate": 82,
       "age": 39
     }
   },
@@ -589,13 +589,13 @@
     "metrics": {
       "height": 67,
       "reach": 70.0,
-      "slpm": 3.9,
-      "career_sig": 1375,
+      "slpm": 4.0,
+      "career_sig": 1474,
       "knockdowns": 4,
-      "td_avg": 1.4,
+      "td_avg": 1.5,
       "sub_wins": 3,
-      "win_pct": 57,
-      "finish_rate": 50,
+      "win_pct": 59,
+      "finish_rate": 46,
       "age": 33
     }
   },
@@ -1048,11 +1048,11 @@
       "height": 70,
       "reach": 74.0,
       "slpm": 3.2,
-      "career_sig": 954,
+      "career_sig": 961,
       "knockdowns": 8,
       "td_avg": 2.3,
       "sub_wins": 17,
-      "win_pct": 69,
+      "win_pct": 68,
       "finish_rate": 84,
       "age": 37
     }
@@ -2653,13 +2653,13 @@
     "metrics": {
       "height": 71,
       "reach": 72.0,
-      "slpm": 3.9,
-      "career_sig": 462,
-      "knockdowns": 6,
+      "slpm": 4.0,
+      "career_sig": 469,
+      "knockdowns": 7,
       "td_avg": 0.9,
       "sub_wins": 1,
-      "win_pct": 70,
-      "finish_rate": 71,
+      "win_pct": 73,
+      "finish_rate": 75,
       "age": 31
     }
   },
@@ -3865,12 +3865,12 @@
     "metrics": {
       "height": 75,
       "reach": 84.0,
-      "slpm": 4.5,
-      "career_sig": 285,
+      "slpm": 4.4,
+      "career_sig": 310,
       "knockdowns": 8,
-      "td_avg": 0.5,
+      "td_avg": 0.4,
       "sub_wins": 0,
-      "win_pct": 75,
+      "win_pct": 69,
       "finish_rate": 78,
       "age": 34
     }
@@ -4140,12 +4140,12 @@
     "metrics": {
       "height": 69,
       "reach": 70.0,
-      "slpm": 4.6,
-      "career_sig": 934,
+      "slpm": 4.5,
+      "career_sig": 990,
       "knockdowns": 4,
-      "td_avg": 0.4,
+      "td_avg": 0.5,
       "sub_wins": 1,
-      "win_pct": 56,
+      "win_pct": 53,
       "finish_rate": 44,
       "age": 35
     }
@@ -5448,7 +5448,7 @@
       "sub_wins": 5,
       "win_pct": 83,
       "finish_rate": 100,
-      "age": 28
+      "age": 29
     }
   },
   {
@@ -5713,12 +5713,12 @@
       "height": 63,
       "reach": 64.0,
       "slpm": 5.5,
-      "career_sig": 2364,
+      "career_sig": 2461,
       "knockdowns": 3,
       "td_avg": 0.8,
       "sub_wins": 1,
-      "win_pct": 47,
-      "finish_rate": 21,
+      "win_pct": 48,
+      "finish_rate": 20,
       "age": 41
     }
   },
@@ -5985,11 +5985,11 @@
       "height": 68,
       "reach": 70.0,
       "slpm": 5.3,
-      "career_sig": 477,
+      "career_sig": 514,
       "knockdowns": 0,
       "td_avg": 0.0,
       "sub_wins": 0,
-      "win_pct": 83,
+      "win_pct": 71,
       "finish_rate": 0,
       "age": 29
     }
@@ -6024,9 +6024,9 @@
     "metrics": {
       "height": 69,
       "reach": 68.0,
-      "career_sig": 83,
+      "career_sig": 99,
       "knockdowns": 0,
-      "sub_wins": 0,
+      "sub_wins": 1,
       "age": 33
     }
   },
