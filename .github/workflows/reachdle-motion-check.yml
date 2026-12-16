@@ -20,10 +20,31 @@ jobs:
           node-version: "24"
       - run: npm ci
       - run: npm test
+      - run: npm run lint
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - name: Check the static export
         run: |
-          python3 -m http.server 3000 --directory out --bind 127.0.0.1 >/tmp/static.log 2>&1 &
-          npm run e2e -- --workers=2 --retries=1 --reporter=line
-      - run: npm run lint
+          python3 - <<'PY' >/tmp/static.log 2>&1 &
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from pathlib import Path
+          from os import chdir
+          chdir("out")
+          class Handler(SimpleHTTPRequestHandler):
+              def translate_path(self, url):
+                  path = super().translate_path(url)
+                  return path + ".html" if Path(path + ".html").is_file() else path
+          ThreadingHTTPServer(("127.0.0.1", 3000), Handler).serve_forever()
+          PY
+          curl -fsS --retry 4 --retry-connrefused http://127.0.0.1:3000/daily >/dev/null
+          mkdir -p ../views
+          npx playwright screenshot --wait-for-timeout 1500 --viewport-size '390,844' --full-page http://127.0.0.1:3000/ ../views/mobile.png
+          npx playwright screenshot --wait-for-timeout 1500 --viewport-size '1366,860' --full-page http://127.0.0.1:3000/ ../views/desktop.png
+          npx playwright screenshot --wait-for-timeout 1500 --viewport-size '390,844' --color-scheme dark --full-page http://127.0.0.1:3000/daily ../views/round.png
+          npm run e2e -- --workers=2 --retries=1 --reporter=line --max-failures=3
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: views
+          path: views/*.png
+          retention-days: 1
