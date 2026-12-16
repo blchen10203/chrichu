@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { bigButton, Header, panel, quietButton } from "@/components/RoundShell";
+import { ResultNumber, quality } from "@/components/Score";
 import { ShareButton } from "@/components/ShareButton";
 import { config } from "@/lib/config";
 import { metricCopy } from "@/lib/copy";
@@ -54,7 +55,7 @@ export function Results({ puzzle, day, state, today }: Props) {
     <>
       <Header modeLabel={puzzle < 1 ? "Daily" : `Daily #${puzzle}`} />
       <div className="flex items-baseline gap-2">
-        <div data-testid="daily-total" className="font-display text-[136px] font-extralight leading-[0.8]">{total}</div>
+        <div data-testid="daily-total" className="font-display text-[136px] font-extralight leading-[0.8]"><ResultNumber value={total} /></div>
         <div className="font-display text-[28px] font-light text-muted">/ 500</div>
       </div>
       <div className={`${panel} flex-none gap-4`}>
@@ -71,8 +72,12 @@ export function Results({ puzzle, day, state, today }: Props) {
                 </div>
                 <div className="font-display text-base tabular-nums">{score}</div>
               </div>
-              <div className="flex h-0.5 bg-line">
-                <div className="bg-text" style={{ width: `${score}%` }} />
+              <div className="flex h-1 rounded-full bg-line">
+                <div className="result-bar rounded-full" style={{
+                  width: `${score}%`,
+                  background: quality(score, "var(--quality-bar)"),
+                  animationDelay: `${110 + i * 65}ms`,
+                }} />
               </div>
             </div>
           );

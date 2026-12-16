@@ -44,7 +44,7 @@ export function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label={dark === null ? "Colour theme" : dark ? "Switch to light mode" : "Switch to dark mode"}
-      className="absolute top-6 right-3 z-10 flex size-11 items-center justify-center rounded-full text-text active:bg-line focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text"
+      className="absolute top-6 right-3 md:right-8 lg:right-14 z-10 flex size-11 items-center justify-center rounded-full text-text active:bg-line focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text"
     >
       {/* Moon in light mode, sun in dark: each spins and fades out as the other spins in.
           Drawn only once the theme is known, so a dark page does not spin the moon away on every load. */}

@@ -53,9 +53,9 @@ export default function DailyPage() {
   const pip = (n: number) => (n < played ? "bg-text" : n === played ? "bg-muted" : "bg-line");
   const top = (
     <div className="flex items-center justify-between">
-      <div className="flex gap-1.5">
+      <div className="flex gap-1.5" aria-hidden="true">
         {[0, 1, 2, 3, 4].map((n) => (
-          <div key={n} className={`h-0.5 w-6 ${pip(n)}`} />
+          <div key={n} className={`h-1 w-6 rounded-full ${pip(n)} ${shown && n === shown.i ? "progress-hit" : ""}`} />
         ))}
       </div>
       <div className="text-xs text-muted">Score {day.scores.reduce((a, b) => a + b, 0)}</div>

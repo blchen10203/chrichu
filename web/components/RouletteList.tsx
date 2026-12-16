@@ -3,7 +3,7 @@
 import { motion, useReducedMotion, type PanInfo } from "motion/react";
 import { useEffect, useId, useRef, useState } from "react";
 import { whereAt } from "@/components/RankingRound";
-import { quality } from "@/components/Reveal";
+import { quality } from "@/components/Score";
 import { headingFocus } from "@/components/RouletteBoard";
 import { bigButton, quietButton } from "@/components/RoundShell";
 import { fighters } from "@/lib/engine/data";

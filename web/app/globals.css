@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "./home.css";
+@import "./play.css";
 
 /* Black on white, with two quiet accents for the reveal's three roles. The corner tokens keep their UFC names:
    blue is the reference fighter, red is your estimate (black); truth is where the answer really was. */
@@ -14,24 +16,6 @@
   --color-red: #000000;
   --font-sans: var(--font-archivo), system-ui, sans-serif;
   --font-display: var(--font-archivo), system-ui, sans-serif;
-
-  /* Reveal feedback: the verdict settles in after the score counts up,
-     the score pops in on a good guess, the panel rings on a spot-on one. */
-  --animate-settle: settle 300ms ease-out 950ms both;
-  --animate-pop: pop 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
-  --animate-ring: ring 900ms ease-out;
-  @keyframes settle {
-    0% { opacity: 0; transform: translateY(4px); }
-    100% { opacity: 1; transform: none; }
-  }
-  @keyframes pop {
-    0% { transform: scale(0.5); opacity: 0; }
-    100% { transform: scale(1); opacity: 1; }
-  }
-  @keyframes ring {
-    0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-text) 25%, transparent); }
-    100% { box-shadow: 0 0 0 20px transparent; }
-  }
 }
 
 /* The reveal's red-to-green score: how light the hue is, so it reads on either background. */
@@ -72,4 +56,26 @@ body {
 .font-display {
   font-variation-settings: "wdth" 62;
   font-variant-numeric: tabular-nums;
+}
+
+:root {
+  --accent: #fc4824;
+  --ease-out-fast: cubic-bezier(.2, .75, .15, 1);
+  --spring: cubic-bezier(.24, 1.42, .32, 1);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 760;
+  letter-spacing: -.055em;
+  font-size: 22px;
+}
+.wordmark svg { color: var(--accent); }
+button:enabled { cursor: pointer; }
+
+@keyframes arrive {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
 }

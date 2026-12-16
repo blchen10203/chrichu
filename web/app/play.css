@@ -1,0 +1,107 @@
+/* The drawing and the controls stay in reach on wide displays. */
+body:has(.round-header) { max-width: 800px; }
+.round-header .wordmark { font-size: 19px; gap: 5px; }
+.round-header .wordmark svg { width: 27px; }
+.round-header .text-muted { font-size: 14px; }
+@media (max-width: 360px) {
+  .round-header .wordmark { font-size: 17px; }
+  .round-header .wordmark svg { width: 22px; }
+  .round-header .text-muted { font-size: 12px; }
+}
+@media (max-height: 900px) {
+  main:has(.round-header) { gap: 16px; }
+  main:has(.round-header) .fighter-rows { gap: 8px; }
+}
+
+.unit-toggle {
+  isolation: isolate;
+  width: 110px;
+  background: color-mix(in srgb, var(--color-line) 60%, transparent);
+  border-radius: 24px;
+  padding: 0 4px;
+}
+.unit-toggle > span {
+  position: absolute;
+  inset: 4px auto 4px 4px;
+  width: calc(50% - 4px);
+  border-radius: 22px;
+  background: var(--color-bg);
+  box-shadow: 0 1px 4px #0002;
+}
+.unit-toggle button { border-radius: 24px; }
+.estimate {
+  min-width: 112px;
+  text-align: center;
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 360;
+  white-space: pre;
+}
+.estimate span { display: inline-block; }
+.round-clock {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  font-size: 17px;
+  font-weight: 620;
+}
+.round-clock > * { grid-area: 1 / 1; }
+.round-clock svg { width: 40px; height: 40px; }
+.round-clock[data-urgent="true"] svg { color: var(--accent); }
+.score-number {
+  position: relative;
+  font-size: clamp(84px, 26vw, 120px);
+  font-weight: 270;
+  line-height: .85;
+  letter-spacing: -.045em;
+}
+.hit-burst { display: none; }
+.share-label { display: inline-flex; align-items: center; gap: 8px; }
+.result-number { display: inline-flex; perspective: 500px; }
+.result-bar, .progress-hit { transform-origin: left; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .round-in { animation: arrive 310ms var(--ease-out-fast) backwards; }
+  .round-clock circle { transition: stroke-dashoffset 330ms var(--ease-out-fast), stroke 240ms; }
+  .round-clock[data-urgent="true"] span { animation: tick 300ms var(--spring); }
+  .game-button, .nudge { transition: transform 340ms var(--spring), background-color 160ms; }
+  .game-button:enabled:active, a.game-button:active { transform: scale(.97); transition-duration: 80ms; }
+  .nudge:active { transform: scale(.89); transition-duration: 70ms; }
+  .progress-hit { animation: fill-line 350ms var(--ease-out-fast); }
+  .score-number { animation: lift 400ms var(--spring); transform-origin: left bottom; }
+  .score-verdict { animation: arrive 300ms var(--ease-out-fast) 600ms backwards; }
+  .comparison > div:last-child { animation: arrive 320ms var(--ease-out-fast) 220ms backwards; }
+  .hit-burst {
+    pointer-events: none;
+    display: block;
+    position: absolute;
+    top: -.25em;
+    right: -.34em;
+    width: .65em;
+    height: .65em;
+    opacity: 0;
+    animation: burst 560ms ease-out 725ms;
+  }
+  .result-number > span { animation: flip-in 480ms var(--ease-out-fast) backwards; }
+  .result-bar { animation: fill-line 580ms var(--ease-out-fast) backwards; }
+  .share-label { animation: lift 290ms var(--spring); }
+  .copy-check { stroke-dasharray: 1; animation: check 320ms ease-out; }
+}
+
+@keyframes lift {
+  from { transform: translateY(6px) scale(.91); opacity: .4; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes tick { from { transform: scale(.8); } }
+@keyframes fill-line { from { transform: scaleX(0); } }
+@keyframes burst {
+  0% { opacity: 0; transform: scale(.25) rotate(-15deg); }
+  28% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1.16) rotate(8deg); }
+}
+@keyframes flip-in {
+  from { transform: translateY(14%) rotateX(-70deg); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes check { from { stroke-dashoffset: 1; } }

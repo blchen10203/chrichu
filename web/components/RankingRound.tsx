@@ -2,7 +2,7 @@
 
 import { useRef, useState, type MouseEvent, type PointerEvent, type ReactNode } from "react";
 import { Avatar } from "@/components/Avatar";
-import { quality } from "@/components/Reveal";
+import { Score, useRevealProgress } from "@/components/Score";
 import { bigButton, Header, panel } from "@/components/RoundShell";
 import { Timer } from "@/components/Timer";
 import { correctCount, type Placement, type RankingRound } from "@/lib/engine/ranking";
@@ -140,7 +140,7 @@ export function RankingShell({ modeLabel, top, seconds, round, onLockIn }: Shell
           {seconds && <Timer seconds={seconds} onExpire={() => onLockIn(placedRef.current)} />}
         </div>
       )}
-      <div className="flex flex-col gap-1">
+      <div className="round-in flex flex-col gap-1">
         <div className="text-xs uppercase tracking-wide text-muted">Official UFC rankings</div>
         <h1 className="text-[26px] font-normal leading-[1.15] tracking-tight text-balance">
           Where do they rank at <span className="font-medium">{round.division}</span>?
@@ -196,39 +196,22 @@ type RevealProps = {
 };
 
 export function RankingReveal({ modeLabel, top, round, placement, score, hpLost, nextLabel, onNext }: RevealProps) {
+  const progress = useRevealProgress();
   const right = correctCount(round, placement);
   const nameOf = (id: FighterId | null) => round.order.find((f) => f.id === id)?.name ?? "nobody";
   return (
     <>
       <Header modeLabel={modeLabel} top={top} />
-      <div className="flex flex-col gap-4">
-        <div className="flex items-end justify-between">
-          <div className="flex items-baseline gap-2">
-            <div
-              data-testid="score"
-              className={`origin-bottom-left font-display text-[120px] font-extralight leading-[0.8] ${score === 100 ? "motion-safe:animate-pop" : ""}`}
-              style={{ color: quality(score, "var(--quality-text)") }}
-            >
-              {score}
-            </div>
-            <div className="font-display text-[28px] font-light text-muted">/ 100</div>
-          </div>
-          <div className="text-right text-sm text-muted">
-            {right} of {round.slots.length} right
-            {hpLost !== undefined && <div className="text-text">−{hpLost.toFixed(1)} HP</div>}
-          </div>
-        </div>
-        <div aria-hidden="true" className="h-1.5 rounded-full bg-line">
-          <div className="h-full rounded-full" style={{ width: `${score}%`, background: quality(score, "var(--quality-bar)") }} />
-        </div>
-      </div>
+      <Score score={score} progress={progress} hpLost={hpLost}>
+        {right} of {round.slots.length} right
+      </Score>
       <div className={panel}>
         <div className="text-xs uppercase tracking-wide text-muted">{round.division} rankings</div>
         <ol className="flex flex-col gap-3">
           {round.slots.map((slot, i) => {
             const ok = placement[i] === slot.fighter.id;
             return (
-              <li key={slot.rank} data-testid="rank-answer" className="flex items-center gap-3">
+              <li key={slot.rank} data-testid="rank-answer" style={{ animationDelay: `${i * 65}ms` }} className="round-in flex items-center gap-3">
                 <span className={rankLabel}>#{slot.rank}</span>
                 <Avatar fighter={slot.fighter} />
                 <div className="flex min-w-0 flex-1 flex-col">

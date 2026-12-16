@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Header, bigButton, panel } from "@/components/RoundShell";
+import { ResultNumber } from "@/components/Score";
 import { Stat } from "@/components/Results";
 import { ShareButton } from "@/components/ShareButton";
 import { config } from "@/lib/config";
@@ -23,7 +24,7 @@ export function SurvivalResults({ survived, best, fatal, onPlayAgain }: Props) {
     <>
       <Header modeLabel="Survival" />
       <div className="flex items-baseline gap-3">
-        <div data-testid="survival-total" className="font-display text-[136px] font-extralight leading-[0.8]">{survived}</div>
+        <div data-testid="survival-total" className="font-display text-[136px] font-extralight leading-[0.8]"><ResultNumber value={survived} /></div>
         <div className="text-[15px] text-muted">{survived === 1 ? "round" : "rounds"}</div>
       </div>
       <div className={`${panel} flex-none gap-6`}>
