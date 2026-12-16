@@ -1,0 +1,29 @@
+name: Check Reachdle motion
+on:
+  push:
+    branches: [reachdle-motion-check]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Check the static export
+        run: |
+          python3 -m http.server 3000 --directory out --bind 127.0.0.1 >/tmp/static.log 2>&1 &
+          npm run e2e -- --workers=2 --retries=1 --reporter=line
+      - run: npm run lint
