@@ -1154,7 +1154,7 @@
       "sub_wins": 0,
       "win_pct": 72,
       "finish_rate": 39,
-      "age": 35
+      "age": 36
     }
   },
   {
@@ -2124,7 +2124,7 @@
       "sub_wins": 3,
       "win_pct": 58,
       "finish_rate": 86,
-      "age": 61
+      "age": 62
     }
   },
   {
@@ -6061,7 +6061,8 @@
       "reach": 71.0,
       "career_sig": 89,
       "knockdowns": 1,
-      "sub_wins": 0
+      "sub_wins": 0,
+      "age": 21
     }
   },
   {
