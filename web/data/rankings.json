@@ -1,6 +1,6 @@
 {
   "source": "https://www.ufc.com/rankings",
-  "fetched_at": "2026-12-29T02:07:48+00:00",
+  "fetched_at": "2026-12-29T23:59:05+00:00",
   "last_updated": "Tuesday, Dec. 15",
   "divisions": [
     {
@@ -323,17 +323,17 @@
         },
         {
           "rank": 12,
-          "name": "Deiveson Figueiredo",
-          "slug": "deiveson-figueiredo",
-          "change": null,
-          "id": "deiveson-figueiredo"
-        },
-        {
-          "rank": 12,
           "name": "Marcus McGhee",
           "slug": "marcus-mcghee",
           "change": null,
           "id": "marcus-mcghee"
+        },
+        {
+          "rank": 12,
+          "name": "Deiveson Figueiredo",
+          "slug": "deiveson-figueiredo",
+          "change": null,
+          "id": "deiveson-figueiredo"
         },
         {
           "rank": 14,
