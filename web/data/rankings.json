@@ -1,6 +1,6 @@
 {
   "source": "https://www.ufc.com/rankings",
-  "fetched_at": "2026-12-31T23:56:37+00:00",
+  "fetched_at": "2027-01-02T00:22:45+00:00",
   "last_updated": "Tuesday, Dec. 15",
   "divisions": [
     {
@@ -58,35 +58,35 @@
           "rank": 7,
           "name": "Ciryl Gane",
           "slug": "ciryl-gane",
-          "change": "Rank aumentado por 1",
+          "change": "+1",
           "id": "ciryl-gane"
         },
         {
           "rank": 8,
           "name": "Tom Aspinall",
           "slug": "tom-aspinall",
-          "change": "Rank aumentado por 1",
+          "change": "+1",
           "id": "tom-aspinall"
         },
         {
           "rank": 9,
           "name": "Sean Strickland",
           "slug": "sean-strickland",
-          "change": "Rank disminuido por 2",
+          "change": "-2",
           "id": "sean-strickland"
         },
         {
           "rank": 10,
           "name": "Alex Pereira",
           "slug": "alex-pereira",
-          "change": "Rank aumentado por 1",
+          "change": "+1",
           "id": "alex-pereira"
         },
         {
           "rank": 11,
           "name": "Merab Dvalishvili",
           "slug": "merab-dvalishvili",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "merab-dvalishvili"
         },
         {
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "division": "Peso mosca",
+      "division": "Flyweight",
       "is_p4p": false,
       "champion": {
         "name": "Joshua Van",
@@ -139,7 +139,7 @@
           "rank": 2,
           "name": "Alexandre Pantoja",
           "slug": "alexandre-pantoja",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "alexandre-pantoja"
         },
         {
@@ -174,14 +174,14 @@
           "rank": 7,
           "name": "Brandon Moreno",
           "slug": "brandon-moreno",
-          "change": "Rank aumentado por 1",
+          "change": "+1",
           "id": "brandon-moreno"
         },
         {
           "rank": 8,
           "name": "Asu Almabayev",
           "slug": "asu-almabayev",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "asu-almabayev"
         },
         {
@@ -215,15 +215,15 @@
         {
           "rank": 13,
           "name": "Sumudaerji",
-          "slug": "sumudaerji",
-          "change": "Rank disminuido por 1",
+          "slug": "su-mudaerji",
+          "change": "-1",
           "id": "sumudaerji"
         },
         {
           "rank": 14,
           "name": "Tagir Ulanbekov",
           "slug": "tagir-ulanbekov",
-          "change": "Rank aumentado por 1",
+          "change": "+1",
           "id": "tagir-ulanbekov"
         },
         {
@@ -236,7 +236,7 @@
       ]
     },
     {
-      "division": "Peso gallo",
+      "division": "Bantamweight",
       "is_p4p": false,
       "champion": {
         "name": "Petr Yan",
@@ -323,17 +323,17 @@
         },
         {
           "rank": 12,
-          "name": "Deiveson Figueiredo",
-          "slug": "deiveson-figueiredo",
-          "change": null,
-          "id": "deiveson-figueiredo"
-        },
-        {
-          "rank": 12,
           "name": "Marcus McGhee",
           "slug": "marcus-mcghee",
           "change": null,
           "id": "marcus-mcghee"
+        },
+        {
+          "rank": 12,
+          "name": "Deiveson Figueiredo",
+          "slug": "deiveson-figueiredo",
+          "change": null,
+          "id": "deiveson-figueiredo"
         },
         {
           "rank": 14,
@@ -352,7 +352,7 @@
       ]
     },
     {
-      "division": "Peso pluma",
+      "division": "Featherweight",
       "is_p4p": false,
       "champion": {
         "name": "Alexander Volkanovski",
@@ -371,7 +371,7 @@
           "rank": 2,
           "name": "Diego Lopes",
           "slug": "diego-lopes",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "diego-lopes"
         },
         {
@@ -468,7 +468,7 @@
       ]
     },
     {
-      "division": "Ligero",
+      "division": "Lightweight",
       "is_p4p": false,
       "champion": {
         "name": "Justin Gaethje",
@@ -501,7 +501,7 @@
           "rank": 4,
           "name": "Charles Oliveira",
           "slug": "charles-oliveira",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "charles-oliveira"
         },
         {
@@ -515,42 +515,42 @@
           "rank": 6,
           "name": "Max Holloway",
           "slug": "max-holloway",
-          "change": "Rank disminuido por 2",
+          "change": "-2",
           "id": "max-holloway"
         },
         {
           "rank": 7,
           "name": "Benoît Saint Denis",
           "slug": "benoit-saint-denis",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "benoit-saint-denis"
         },
         {
           "rank": 8,
           "name": "Quillan Salkilld",
           "slug": "quillan-salkilld",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "quillan-salkilld"
         },
         {
           "rank": 9,
           "name": "Mauricio Ruffy",
           "slug": "mauricio-ruffy",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "mauricio-ruffy"
         },
         {
           "rank": 10,
           "name": "Salahdine Parnasse",
           "slug": "salahdine-parnasse",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "salahdine-parnasse"
         },
         {
           "rank": 11,
           "name": "Mateusz Gamrot",
           "slug": "mateusz-gamrot",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "mateusz-gamrot"
         },
         {
@@ -564,7 +564,7 @@
           "rank": 13,
           "name": "Rafael Fiziev",
           "slug": "rafael-fiziev",
-          "change": "Rank disminuido por 2",
+          "change": "-2",
           "id": "rafael-fiziev"
         },
         {
@@ -578,13 +578,13 @@
           "rank": 15,
           "name": "Renato Moicano",
           "slug": "renato-moicano",
-          "change": "Rank disminuido por 2",
+          "change": "-2",
           "id": "renato-moicano"
         }
       ]
     },
     {
-      "division": "Peso welter",
+      "division": "Welterweight",
       "is_p4p": false,
       "champion": {
         "name": "Islam Makhachev",
@@ -700,7 +700,7 @@
       ]
     },
     {
-      "division": "Peso medio",
+      "division": "Middleweight",
       "is_p4p": false,
       "champion": {
         "name": "Sean Strickland",
@@ -816,7 +816,7 @@
       ]
     },
     {
-      "division": "Peso semipesado",
+      "division": "Light Heavyweight",
       "is_p4p": false,
       "champion": {
         "name": "Carlos Ulberg",
@@ -932,7 +932,7 @@
       ]
     },
     {
-      "division": "De peso pesado",
+      "division": "Heavyweight",
       "is_p4p": false,
       "champion": {
         "name": "Ciryl Gane",
@@ -972,77 +972,77 @@
           "rank": 5,
           "name": "Sergei Pavlovich",
           "slug": "sergei-pavlovich",
-          "change": "Rank disminuido por 2",
+          "change": "-2",
           "id": "sergei-pavlovich"
         },
         {
           "rank": 6,
           "name": "Curtis Blaydes",
           "slug": "curtis-blaydes",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "curtis-blaydes"
         },
         {
           "rank": 7,
           "name": "Johnny Walker",
           "slug": "johnny-walker",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "johnny-walker"
         },
         {
           "rank": 8,
           "name": "Rizvan Kuniev",
           "slug": "rizvan-kuniev",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "rizvan-kuniev"
         },
         {
           "rank": 9,
           "name": "Waldo Cortes Acosta",
           "slug": "waldo-cortes-acosta",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": null
         },
         {
           "rank": 10,
           "name": "Vitor Petrino",
           "slug": "vitor-petrino",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "vitor-petrino"
         },
         {
           "rank": 11,
           "name": "Serghei Spivac",
           "slug": "serghei-spivac",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "serghei-spivac"
         },
         {
           "rank": 12,
           "name": "Ante Delija",
           "slug": "ante-delija",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "ante-delija"
         },
         {
           "rank": 13,
           "name": "Valter Walker",
           "slug": "valter-walker",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "valter-walker"
         },
         {
           "rank": 14,
           "name": "Tyrell Fortune",
           "slug": "tyrell-fortune",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": null
         },
         {
           "rank": 15,
           "name": "Derrick Lewis",
           "slug": "derrick-lewis",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "derrick-lewis"
         }
       ]
@@ -1164,7 +1164,7 @@
       ]
     },
     {
-      "division": "Peso de la mujer",
+      "division": "Women's Strawweight",
       "is_p4p": false,
       "champion": {
         "name": "Mackenzie Dern",
@@ -1253,14 +1253,14 @@
           "rank": 12,
           "name": "Piera Rodriguez",
           "slug": "piera-rodriguez",
-          "change": "Rank aumentado por 1",
+          "change": "+1",
           "id": "piera-rodriguez"
         },
         {
           "rank": 13,
           "name": "Amanda Ribas",
           "slug": "amanda-ribas",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "amanda-ribas"
         },
         {
@@ -1396,7 +1396,7 @@
       ]
     },
     {
-      "division": "Gallo de las mujeres",
+      "division": "Women's Bantamweight",
       "is_p4p": false,
       "champion": {
         "name": "Kayla Harrison",
@@ -1422,7 +1422,7 @@
           "rank": 3,
           "name": "Julianna Peña",
           "slug": "julianna-pena",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "julianna-pena"
         },
         {
@@ -1457,14 +1457,14 @@
           "rank": 8,
           "name": "Michelle Montague",
           "slug": "michelle-montague",
-          "change": "Rank aumentado por 3",
+          "change": "+3",
           "id": "michelle-montague"
         },
         {
           "rank": 9,
           "name": "Raquel Pennington",
           "slug": "raquel-pennington",
-          "change": "Rank disminuido por 1",
+          "change": "-1",
           "id": "raquel-pennington"
         },
         {
@@ -1478,7 +1478,7 @@
           "rank": 11,
           "name": "Jacqueline Cavalcanti",
           "slug": "jacqueline-cavalcanti",
-          "change": "Rank disminuido por 2",
+          "change": "-2",
           "id": "jacqueline-cavalcanti"
         },
         {
