@@ -3619,7 +3619,7 @@
     "id": "macy-chiasson",
     "name": "Macy Chiasson",
     "dob": "1991-07-27",
-    "active": true,
+    "active": false,
     "daily": true,
     "hasImage": true,
     "metrics": {
@@ -4094,7 +4094,7 @@
     "id": "sumudaerji",
     "name": "Sumudaerji",
     "dob": "1996-01-20",
-    "active": true,
+    "active": false,
     "daily": false,
     "hasImage": true,
     "metrics": {
